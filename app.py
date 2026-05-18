@@ -91,10 +91,6 @@ def build_issue_body(alert, severity, timestamp):
 
 ---
 
-### Next Steps
-- [ ] Investigate VM: `{alert['instance']}`
-- [ ] Check Grafana dashboard for timeline
-- [ ] Resolve root cause and close this ticket
 
 ---
 *Auto-created by alert-to-ticket · KVM Lab*
